@@ -10,9 +10,8 @@ function App() {
       <header>
         <h1>Deep Space Explorer Print Set</h1>
         <p>
-          Bring the wonders of the cosmos into your workspace. This curated collection
-          features ultra-high-resolution captures of Martian panoramas, distant stellar
-          nurseries, and brilliant supernova remnants. Perfect for inspiring modern studios.
+          Decorate your workspace with a premium print collection capturing the
+          raw majesty of deep space.
         </p>
       </header>
     </main>
